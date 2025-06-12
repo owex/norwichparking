@@ -1,10 +1,10 @@
-import Parking from '@/resources/blocks/Parking'
+import ParkingMaintenance from '@/resources/blocks/ParkingMaintenance'
 import DefaultLayout from '@/resources/layout/DefaultLayout'
 
 export default function Home() {
   return (
     <DefaultLayout>
-      <Parking />
+      <ParkingMaintenance />
     </DefaultLayout>
   )
 }
