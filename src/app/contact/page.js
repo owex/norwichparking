@@ -1,0 +1,13 @@
+import GuidePage from '@/resources/layout/GuideChrome'
+import { site } from '@/resources/data/site'
+
+export const metadata = { title: 'Contact & Corrections | Norwich Parking', description: 'Report an error in the Norwich Parking guide or get in touch about the website.' }
+
+export default function Contact() {
+  return <GuidePage title="Contact & corrections" intro="Found a change or a mistake in the guide? Let us know.">
+    <h2>Report an issue on GitHub</h2><p>Use GitHub Issues for website bugs, incorrect parking information and suggestions for the guide. You will need a GitHub account to submit an issue.</p><p><a className="guide-button" href={`${site.issuesUrl}/new`}>Report an issue</a></p><p><a href={site.issuesUrl}>Browse existing issues</a> to see whether a problem has already been reported, or <a href={site.repositoryUrl}>view the project on GitHub</a>.</p><p><strong>Issues are public.</strong> Do not include private contact details, vehicle registrations, payment information or personal documents. For a sensitive enquiry, do not post the details publicly{site.contactEmail ? <>; email <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a> instead</> : '; you can ask for a private contact route without including the sensitive information'}.</p>
+    <h2>Report a correction</h2><p>Please include:</p><ul><li>The car park name and the page or listing you are referring to.</li><li>What appears to be incorrect and the information you believe is current.</li><li>A link to the operator’s page, or a recent photo of the relevant sign with the date it was taken.</li></ul><p>We check reports against the operator’s information before updating the guide. If sources conflict, we may need clarification from the operator. We cannot promise an immediate response or update.</p>
+    <p>Please do not send vehicle registration documents, payment details, Blue Badge numbers or photographs identifying other people or vehicles.</p>
+    <h2>Parking payments, fines and permits</h2><p>We cannot take payments, cancel parking charges, reserve spaces or process permits. Contact the organisation responsible:</p><ul><li><a href="https://www.norwich.gov.uk/parking">Norwich City Council parking services</a> for council car park information.</li><li><a href="https://www.parkingoperations.co.uk/about-us/norwich/">Parking Operations</a> for Norwich permits and the relevant parking enforcement services.</li><li>For a private car park, use the operator link in that listing’s Details. For a parking charge, follow the contact and appeal instructions on the notice.</li></ul>
+  </GuidePage>
+}

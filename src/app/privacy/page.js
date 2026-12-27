@@ -1,190 +1,22 @@
-import DefaultLayout from '@/resources/layout/DefaultLayout'
+import Link from 'next/link'
+import GuidePage from '@/resources/layout/GuideChrome'
+import { site } from '@/resources/data/site'
+
+export const metadata = { title: 'Privacy & Cookies | Norwich Parking', description: 'How Norwich Parking handles location, searches, analytics, cookies and contact messages.' }
 
 export default function Privacy() {
-  return (
-    <DefaultLayout>
-      <div className="prose mx-auto">
-        <h1>Privacy Policy</h1>
-
-        <p>
-          At norwichparking.co.uk, accessible from norwichparking.co.uk, one of
-          our main priorities is the privacy of our visitors. This Privacy
-          Policy document contains types of information that is collected and
-          recorded by norwichparking.co.uk and how we use it.
-        </p>
-
-        <p>
-          If you have additional questions or require more information about our
-          Privacy Policy, do not hesitate to contact us.
-        </p>
-
-        <h2>General Data Protection Regulation (GDPR)</h2>
-        <p>We are a Data Controller of your information.</p>
-
-        <p>
-          norwichparking.co.uk legal basis for collecting and using the personal
-          information described in this Privacy Policy depends on the Personal
-          Information we collect and the specific context in which we collect
-          the information:
-        </p>
-        <ul>
-          <li>norwichparking.co.uk needs to perform a contract with you</li>
-          <li>You have given norwichparking.co.uk permission to do so</li>
-          <li>
-            Processing your personal information is in norwichparking.co.uk
-            legitimate interests
-          </li>
-          <li>norwichparking.co.uk needs to comply with the law</li>
-        </ul>
-
-        <p>
-          norwichparking.co.uk will retain your personal information only for as
-          long as is necessary for the purposes set out in this Privacy Policy.
-          We will retain and use your information to the extent necessary to
-          comply with our legal obligations, resolve disputes, and enforce our
-          policies.
-        </p>
-
-        <p>
-          If you are a resident of the European Economic Area (EEA), you have
-          certain data protection rights. If you wish to be informed what
-          Personal Information we hold about you and if you want it to be
-          removed from our systems, please contact us.
-        </p>
-        <p>
-          In certain circumstances, you have the following data protection
-          rights:
-        </p>
-        <ul>
-          <li>
-            The right to access, update or to delete the information we have on
-            you.
-          </li>
-          <li>The right of rectification.</li>
-          <li>The right to object.</li>
-          <li>The right of restriction.</li>
-          <li>The right to data portability</li>
-          <li>The right to withdraw consent</li>
-        </ul>
-
-        <h2>Log Files</h2>
-
-        <p>
-          norwichparking.co.uk follows a standard procedure of using log files.
-          These files log visitors when they visit websites. All hosting
-          companies do this and a part of hosting services' analytics. The
-          information collected by log files include internet protocol (IP)
-          addresses, browser type, Internet Service Provider (ISP), date and
-          time stamp, referring/exit pages, and possibly the number of clicks.
-          These are not linked to any information that is personally
-          identifiable. The purpose of the information is for analyzing trends,
-          administering the site, tracking users' movement on the website, and
-          gathering demographic information.
-        </p>
-
-        <h2>Cookies and Web Beacons</h2>
-
-        <p>
-          Like any other website, norwichparking.co.uk uses "cookies". These
-          cookies are used to store information including visitors' preferences,
-          and the pages on the website that the visitor accessed or visited. The
-          information is used to optimize the users' experience by customizing
-          our web page content based on visitors' browser type and/or other
-          information.
-        </p>
-
-        <h2>Google DoubleClick DART Cookie</h2>
-
-        <p>
-          Google is one of a third-party vendor on our site. It also uses
-          cookies, known as DART cookies, to serve ads to our site visitors
-          based upon their visit to www.website.com and other sites on the
-          internet. However, visitors may choose to decline the use of DART
-          cookies by visiting the Google ad and content network Privacy Policy
-          at the following URL –{' '}
-          <a href="https://policies.google.com/technologies/ads">
-            https://policies.google.com/technologies/ads
-          </a>
-        </p>
-
-        <h2>Privacy Policies</h2>
-
-        <p>
-          You may consult this list to find the Privacy Policy for each of the
-          advertising partners of norwichparking.co.uk.
-        </p>
-
-        <p>
-          Third-party ad servers or ad networks uses technologies like cookies,
-          JavaScript, or Web Beacons that are used in their respective
-          advertisements and links that appear on norwichparking.co.uk, which
-          are sent directly to users' browser. They automatically receive your
-          IP address when this occurs. These technologies are used to measure
-          the effectiveness of their advertising campaigns and/or to personalize
-          the advertising content that you see on websites that you visit.
-        </p>
-
-        <p>
-          Note that norwichparking.co.uk has no access to or control over these
-          cookies that are used by third-party advertisers.
-        </p>
-
-        <h2>Third Party Privacy Policies</h2>
-
-        <p>
-          norwichparking.co.uk's Privacy Policy does not apply to other
-          advertisers or websites. Thus, we are advising you to consult the
-          respective Privacy Policies of these third-party ad servers for more
-          detailed information. It may include their practices and instructions
-          about how to opt-out of certain options.{' '}
-        </p>
-
-        <p>
-          You can choose to disable cookies through your individual browser
-          options. To know more detailed information about cookie management
-          with specific web browsers, it can be found at the browsers'
-          respective websites.
-        </p>
-
-        <h2>Children's Information</h2>
-
-        <p>
-          Another part of our priority is adding protection for children while
-          using the internet. We encourage parents and guardians to observe,
-          participate in, and/or monitor and guide their online activity.
-        </p>
-
-        <p>
-          norwichparking.co.uk does not knowingly collect any Personal
-          Identifiable Information from children under the age of 13. If you
-          think that your child provided this kind of information on our
-          website, we strongly encourage you to contact us immediately and we
-          will do our best efforts to promptly remove such information from our
-          records.
-        </p>
-
-        <h2>Online Privacy Policy Only</h2>
-
-        <p>
-          Our Privacy Policy applies only to our online activities and is valid
-          for visitors to our website with regards to the information that they
-          shared and/or collect in norwichparking.co.uk. This policy is not
-          applicable to any information collected offline or via channels other
-          than this website.
-        </p>
-
-        <h2>Consent</h2>
-
-        <p>
-          By using our website, you hereby consent to our Privacy Policy and
-          agree to its terms.
-        </p>
-      </div>
-    </DefaultLayout>
-  )
-}
-
-export const metadata = {
-  title: 'Privacy | Norwich Parking',
-  description: '',
+  const analyticsEnabled = Boolean(process.env.NEXT_PUBLIC_GOOGLE_ANALYTICS)
+  return <GuidePage title="Privacy & cookies" intro={`Last updated ${site.policyUpdated}.`}>
+    <h2>Who is responsible</h2><p>Norwich Parking is an independent parking information website{site.operator ? ` operated by ${site.operator}` : ''}. For questions about your information or this notice, {site.contactEmail ? <>email <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></> : <>see our <Link href="/contact">contact page</Link></>}.</p>
+    <h2>Using the guide and searching</h2><p>You do not need an account to use this guide, and we do not take parking payments. Submitting the homepage search places your search text in the page URL. That URL may appear in browser history, hosting logs and, when enabled, analytics. Use a car park name or postcode rather than personal or sensitive information. Table filters and sorting are held in the page’s memory.</p>
+    <h2>Finding your nearest car park</h2><p>We request your browser location only after you select Use my location and grant permission. Latitude, longitude and reported accuracy are used in the page to calculate straight-line distances. This feature does not send those coordinates to our server or analytics, or save them in cookies or browser storage. Clear location or leaving the page removes them from the page’s memory.</p><p>Your browser or device’s location provider may process information under its own privacy terms. You can refuse or revoke location permission in browser settings and still use the guide.</p>
+    <h2>Analytics and cookies</h2>{analyticsEnabled ? <p>Google Analytics is enabled on this version of the website to help us understand page use. It can collect page URLs, browser and device information, approximate location and usage events, and can use cookies to recognise visits. Google receives information such as your IP address when its scripts load. We do not send the coordinates from the nearest-car-park feature to Analytics.</p> : <p>Google Analytics is not enabled on this version of the website. The parking search, filters and nearest-car-park feature do not set cookies or use local storage.</p>}
+    <p>Where Google Analytics is enabled, you can read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner sites</a> and use Google’s <a href="https://tools.google.com/dlpage/gaoptout">Analytics opt-out browser add-on</a>. Browser settings also let you block or delete cookies. These tools do not erase information already collected.</p>
+    <h2>Advertising</h2><p>This version of the website does not load AdSense advertising code. If advertising is introduced, this notice and the available consent choices will need to be updated before it is enabled.</p><p>Google advertising services, when used, may allow Google and other vendors to use cookies based on visits to this and other websites. Advertising cookies can help personalise ads. Google’s <a href="https://adssettings.google.com/">ad settings</a> let you manage personalised advertising; this is separate from a website’s consent controls.</p>
+    <h2>Hosting and external websites</h2><p>The About page displays a profile photo hosted by LinkedIn. Loading that image sends a request to LinkedIn’s image service, which receives technical information such as your IP address. The image is requested without a referring page URL.</p><p>Serving a web page requires our hosting service to process technical information such as your IP address and the requested URL. The service may keep access and security logs. This guide does not maintain a separate visitor account database.</p><p>Map directions, car park sources and permit applications open third-party websites. We do not automatically send your browser coordinates in directions links. Those websites process information under their own privacy policies when you visit them.</p>
+    <h2>Optional support through Ko-fi</h2><p>Support links take you to Ko-fi. No Ko-fi widget or payment form is embedded in this website. If you choose to contribute, Ko-fi and its payment providers handle the transaction under their own privacy policies; this site does not receive your card details.</p>
+    <h2>Issues and corrections on GitHub</h2><p>Reports are handled through <a href={site.issuesUrl}>GitHub Issues</a>. Your issue, comments, attachments and GitHub profile information are publicly visible. Do not post personal documents, vehicle registrations, payment details or sensitive information. GitHub handles account and platform data under its own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p><p>We use reports to investigate problems and maintain the guide. Public discussions may remain in the project history after an issue is closed. We may check a correction with the parking operator without sharing your identifying information. For a sensitive request, see our <Link href="/contact">contact guidance</Link> and do not publish the details in an issue.</p><p>If you contact us privately, the information you provide is used to handle your enquiry and any necessary follow-up. Technical log and Analytics retention depend on the hosting and Google account settings.</p>
+    <h2>Your choices and rights</h2><p>You can decline browser location access and use the guide without it. For personal information we hold about you, you may request access, correction or deletion, or raise an objection to its use. The rights that apply depend on the information and circumstances. Contact us using the details above. You can also raise a data protection concern with the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner’s Office</a>.</p>
+    <h2>Changes to this notice</h2><p>We will update this page when the site’s handling of information changes. The date at the top records the latest revision.</p>
+  </GuidePage>
 }
