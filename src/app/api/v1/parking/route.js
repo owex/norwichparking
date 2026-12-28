@@ -1,3 +1,6 @@
+// The legacy live feed must never be fetched during a static build.
+export const dynamic = 'force-dynamic'
+
 import xmljs from 'xml-js'
 import { getProperty } from 'dot-prop'
 import { extraLocationData } from '@/resources/data/locations'

@@ -9,8 +9,7 @@ const GoogleAnalytics = ({ ga_id }) => {
     <>
       <Script
         async
-        src={`https://www.googletagmanager.com/gtag/js? 
-            id=${ga_id}`}
+        src={`https://www.googletagmanager.com/gtag/js?id=${ga_id}`}
       ></Script>
       <Script
         id="google-analytics"

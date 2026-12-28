@@ -1,0 +1,226 @@
+{
+  "barn-road": {
+    "latitude": 52.632024,
+    "longitude": 1.286065,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/barn-road-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "chantry": {
+    "latitude": 52.62696,
+    "longitude": 1.291486,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/chantry-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "rose-lane": {
+    "latitude": 52.628042,
+    "longitude": 1.302991,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/rose-lane-multi-storey-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "st-andrews": {
+    "latitude": 52.63122,
+    "longitude": 1.293424,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/st-andrews-multi-storey-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "st-giles": {
+    "latitude": 52.629598,
+    "longitude": 1.290615,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/st-giles-multi-storey-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "chapel-field-east": {
+    "latitude": 52.627026,
+    "longitude": 1.289097,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/chapel-field-east-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "colegate": {
+    "latitude": 52.634241,
+    "longitude": 1.295723,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/colegate-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "monastery-court": {
+    "latitude": 52.631556,
+    "longitude": 1.296264,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/monastery-court-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "pottergate": {
+    "latitude": 52.630058,
+    "longitude": 1.290514,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/pottergate-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "queens-road": {
+    "latitude": 52.621992,
+    "longitude": 1.29677,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/queens-road-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "rouen-road": {
+    "latitude": 52.624512,
+    "longitude": 1.30001,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/rouen-road-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "st-crispins": {
+    "latitude": 52.6369803,
+    "longitude": 1.2897096,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/st-crispins-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "westwick-street": {
+    "latitude": 52.633603,
+    "longitude": 1.287402,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/westwick-street-car-park",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "eaton-park": {
+    "latitude": 52.621406,
+    "longitude": 1.260961,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/eaton-park-car-parks",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "all-saints-green-street-parking-aviva": {
+    "latitude": 52.624294,
+    "longitude": 1.294987,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/all-saints-green-street-parking-aviva",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "all-saints-green-street-parking-john-lewis": {
+    "latitude": 52.624815,
+    "longitude": 1.295442,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/all-saints-green-street-parking-john-lewis",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "bank-plain-street-parking": {
+    "latitude": 52.62997,
+    "longitude": 1.297364,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/bank-plain-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "bank-street-street-parking": {
+    "latitude": 52.62965,
+    "longitude": 1.298083,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/bank-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "ber-street-street-parking": {
+    "latitude": 52.625528,
+    "longitude": 1.296393,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/ber-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "bethel-street-street-parking": {
+    "latitude": 52.62812,
+    "longitude": 1.291603,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/bethel-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "brigg-street-street-parking": {
+    "latitude": 52.626655,
+    "longitude": 1.293211,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/brigg-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "cathedral-street-street-parking": {
+    "latitude": 52.629833,
+    "longitude": 1.303195,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/cathedral-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "cowgate-street-parking": {
+    "latitude": 52.63668,
+    "longitude": 1.297289,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/cowgate-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "gentlemans-walk-street-parking": {
+    "latitude": 52.628921,
+    "longitude": 1.293437,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/gentlemans-walk-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "king-street-street-parking": {
+    "latitude": 52.628873,
+    "longitude": 1.299225,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/king-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "london-street-street-parking": {
+    "latitude": 52.629061,
+    "longitude": 1.293963,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/london-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "mandela-close-street-parking": {
+    "latitude": 52.632786,
+    "longitude": 1.290358,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/mandela-close-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "opie-street-street-parking": {
+    "latitude": 52.629683,
+    "longitude": 1.296131,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/opie-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "princes-street-street-parking": {
+    "latitude": 52.630719,
+    "longitude": 1.295986,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/princes-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "rouen-road-street-parking": {
+    "latitude": 52.62603,
+    "longitude": 1.298635,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/rouen-road-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "st-benedicts-street-street-parking": {
+    "latitude": 52.631399,
+    "longitude": 1.28723,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/st-benedicts-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  },
+  "st-georges-street-street-parking": {
+    "latitude": 52.632363,
+    "longitude": 1.294473,
+    "source": "https://www.norwich.gov.uk/parking/find-car-parking-norwich/st-georges-street-street-parking",
+    "kind": "Council map pin",
+    "checkedOn": "2026-12-27"
+  }
+}

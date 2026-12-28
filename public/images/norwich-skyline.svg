@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 500" fill="none">
+  <title>Illustrated Norwich skyline</title>
+  <desc>A stylised Norwich Cathedral spire and Norwich Castle above terracotta rooftops, trees and the River Wensum.</desc>
+  <circle cx="1060" cy="142" r="92" fill="#E9B869"/>
+  <g stroke="#78918B" stroke-width="2" stroke-linecap="round"><path d="M1090 47q9-9 18 0 9-9 18 0M1203 113q7-7 14 0 7-7 14 0M360 140q7-7 14 0 7-7 14 0"/></g>
+  <path d="M0 350Q180 282 350 324T710 308T1070 303T1440 320V500H0Z" fill="#C2CCC0"/>
+  <g fill="#8C9E8E"><path d="M0 313h57v-30l29-25 29 25v30h38v-48l39-26 39 26v48h42v-27h62v41h45v-51l34-27 34 27v45h85v-30h100v61h87v-54h80v18h61v-35h68v39h52v-49h78v40h61v-57h56v54h77v-29h80v36h90v-50h75v37h88v-15h44v165H0Z"/></g>
+  <!-- Cathedral: long nave, Norman crossing tower and slender stone spire. -->
+  <g fill="#45665F"><path d="M368 331v-66l23-18 23 18v-12h43v-80h9v-13h9L494 36l19 124h9v13h9v80h27v-17l33 23v72Z"/><path d="M464 174h61v-7h-61Z" fill="#D9D8BE"/><path d="M479 252v-51q0-9 6-9t6 9v51m10 0v-51q0-9 6-9t6 9v51" stroke="#8FA395" stroke-width="4"/><path d="M493 150V80" stroke="#92A796" stroke-width="2"/><path d="M381 283v24m19-24v24m29-35v34m16-34v34m101-33v33m17-33v33m17-28v28" stroke="#A5B09A" stroke-width="5"/></g>
+  <!-- Castle keep above its grassy mound. -->
+  <path d="M835 356q37-78 109-78t132 78" fill="#6D8061"/>
+  <path d="M883 280V188h15v9h16v-9h16v9h16v-9h16v9h16v-9h16v9h16v-9h15v92Z" fill="#D5C29D"/>
+  <path d="M883 204h142M883 268h142" stroke="#AC9676" stroke-width="3"/>
+  <g stroke="#AC9676" stroke-width="2"><path d="M892 211v49h17v-49m10 0v49h17v-49m10 0v49h17v-49m10 0v49h17v-49m10 0v49h16v-49"/></g>
+  <g fill="#596C5C"><path d="M899 229v-7a3 3 0 0 1 6 0v7Zm27 0v-7a3 3 0 0 1 6 0v7Zm27 0v-7a3 3 0 0 1 6 0v7Zm27 0v-7a3 3 0 0 1 6 0v7Z"/></g>
+  <g fill="#527365"><circle cx="199" cy="302" r="36"/><circle cx="230" cy="319" r="30"/><circle cx="1161" cy="300" r="39"/><circle cx="1200" cy="320" r="29"/><circle cx="714" cy="316" r="28"/></g>
+  <path d="M0 383q250-29 481-9t474-2 485-20v148H0Z" fill="#2E544C"/>
+  <g><path d="M62 378v-54h85v54" fill="#D2BA94"/><path d="m51 326 54-40 55 40Z" fill="#AF6953"/><path d="M152 380v-62h61v62" fill="#E5CEAA"/><path d="m145 321 38-34 38 34Z" fill="#C17F5E"/><path d="M223 382v-44h80v44" fill="#CBA17D"/><path d="m215 341 48-32 49 32Z" fill="#975D4C"/><path d="M1121 370v-40h73v40" fill="#D3B18D"/><path d="m1114 333 44-33 43 33Z" fill="#B47357"/><path d="M1208 367v-64h81v64" fill="#DFCEAA"/><path d="m1200 306 48-40 49 40Z" fill="#AD6750"/><path d="M1301 366v-45h70v45" fill="#C7AC84"/><path d="m1295 324 41-30 43 30Z" fill="#BB7B59"/></g>
+  <g fill="#43635A"><path d="M78 341h10v15H78zm22 0h10v15h-10zm23 0h10v15h-10zm44-3h10v15h-10zm21 0h10v15h-10zm51 11h10v14h-10zm28 0h10v14h-10zm870-7h10v14h-10zm24 0h10v14h-10zm63-22h11v17h-11zm27 0h11v17h-11zm64 17h11v15h-11zm26 0h11v15h-11z"/></g>
+  <path d="M0 415q234-26 481-3t493-3 466-5v96H0Z" fill="#8CAAA0"/>
+  <g stroke="#BDD0BB" stroke-width="3" stroke-linecap="round"><path d="M70 445h152m50 21h90m330-26h158m-90 33h63m250-31h150m-70 28h155"/></g>
+  <path d="M0 471q216-20 383 29H0Zm1440-18q-150-7-269 47h269Z" fill="#254C43"/>
+</svg>
